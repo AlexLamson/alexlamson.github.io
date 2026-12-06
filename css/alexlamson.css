@@ -45,11 +45,6 @@ tr:nth-child(even) {
     background-color: lightgray;
 }
 
-main li a {
-    margin-bottom: 10px;
-    display: inline-block;
-}
-
 .offscreen {
 	position:absolute;
 	left:-10000px;
