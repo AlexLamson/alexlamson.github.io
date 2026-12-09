@@ -1,0 +1,2 @@
+#!/bin/sh
+exec uvx --quiet pre-commit@4.6.0 run --hook-stage pre-commit

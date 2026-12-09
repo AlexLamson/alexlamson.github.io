@@ -1,0 +1,12 @@
+# Enable the tracked hooks with: git config --local core.hooksPath .githooks
+# Run a full pass with: uvx --quiet pre-commit@4.6.0 run --all-files
+repos:
+  - repo: local
+    hooks:
+      - id: biome
+        name: JavaScript and HTML static analysis
+        entry: npm exec --prefer-offline --yes --package=@biomejs/biome@2.6.10 -- biome lint --config-path=.githooks/biome.json
+        language: system
+        files: '\.(c?js|mjs|html)$'
+        exclude: '^js/(bootstrap\.min|jquery\.min|p5\.min|popper\.min)\.js$'
+        require_serial: true

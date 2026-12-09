@@ -1,0 +1,26 @@
+{
+  "$schema": "https://biomejs.dev/schemas/2.6.10/schema.json",
+  "html": {
+    "experimentalFullSupportEnabled": true
+  },
+  "linter": {
+    "rules": {
+      "preset": "none",
+      "correctness": {
+        "noConstAssign": "error",
+        "noInvalidBuiltinInstantiation": "error",
+        "noUnreachable": "error"
+      },
+      "suspicious": {
+        "noDuplicateObjectKeys": "error",
+        "noDuplicateCase": "error"
+      }
+    }
+  },
+  "overrides": [
+    {
+      "includes": ["js/national_days.js"],
+      "linter": { "rules": { "suspicious": { "noDuplicateObjectKeys": "warn" } } }
+    }
+  ]
+}
