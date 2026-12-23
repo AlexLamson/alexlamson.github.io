@@ -1,0 +1,10 @@
+# Settings for python C:/repos/ship/ship.py; its README explains them.
+# GitHub Pages publishes master a minute or so after the push.
+trunk = "master"
+
+[app]
+run = "python -m http.server {port} --bind 127.0.0.1"
+
+[[page]]
+path = "/"
+shows = ["text=Alex Lamson"]
