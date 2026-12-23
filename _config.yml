@@ -1,5 +1,7 @@
 exclude:
+  - AGENTS.md
   - assets/*-Private.pdf
+  - CLAUDE.md
   - node_modules/
   - notes/
   - package.json
